@@ -1,0 +1,97 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+% !Mode:: "TeX:UTF-8"
+
+\documentclass{resume}
+\usepackage{zh_CN-Adobefonts_external} % Simplified Chinese Support using external fonts (./fonts/zh_CN-Adobe/)
+% \usepackage{NotoSansSC_external}
+% \usepackage{NotoSerifCJKsc_external}
+% \usepackage{zh_CN-Adobefonts_internal} % Simplified Chinese Support using system fonts
+\usepackage{linespacing_fix} % disable extra space before next section
+\usepackage{cite}
+
+\begin{document}
+\pagenumbering{gobble} % suppress displaying page number
+
+\name{蓝叶波}
+
+\basicInfo{
+  \email{lanyebo@foxmail.com} \textperiodcentered\ 
+  \phone{(+86) 147-5723-7980} \textperiodcentered\ 
+  \github[LanYebo]{https://github.com/LanYebo}\
+  % \linkedin[billryan8]{https://www.linkedin.com/in/billryan8}
+}
+ 
+\section{\faGraduationCap\  教育背景}
+\datedsubsection{\textbf{四川农业大学}, 四川, 雅安}{2020 -- 2024}
+\textit{学士}\ 计算机科学与技术
+\begin{itemize}[leftmargin=*, itemsep=0.2ex]
+  \item \textbf{学业成绩:} 专业排名前 20\%
+  \item \textbf{相关课程:} 数据结构 (96/100), python (95/100), 数字逻辑 (93/100), 算法设计与分析 (90/100), 面向对象程序设计C++ (95/100), 高等数学 (91/100), 概率论与数理统计 (96/100)
+\end{itemize}
+
+\section{\faUsers\ 工作/项目经历}
+
+\datedsubsection{\textbf{微网优联科技（成都）有限公司深圳分公司}}{2024年6月 -- 至今}
+\role{C, Linux}{嵌入式软件开发工程师}
+\begin{onehalfspacing}
+负责高通、海思、瑞昱芯片方案的组网设备嵌入式软件开发
+\begin{itemize}
+  \item \textbf{实现}了高通平台的核心功能模块，包括设备工作模式切换、Auto DHCP 及多IP地址管理，\textbf{确保了产品在复杂网络环境下的稳定运行}
+  \item \textbf{深入排查并修复}了高通 SDK 在多线程环境下的概率性构建失败问题，通过\textbf{分析竞态条件与构建日志}，将构建成功率从约 30\% 提升至 100\%
+  \item \textbf{优化}海思方案的 Samba VFS 缓冲区机制，下载速率提升\textbf{数百倍}，并增强了对多种视频格式的流畅播放支持
+  \item \textbf{修改}了 netifd 的构建流程以支持本地编译，并\textbf{扩展}其事件处理机制，\textbf{实现了对自定义网络事件的精细化管理}
+\end{itemize}
+\end{onehalfspacing}
+
+% \datedsubsection{\textbf{\LaTeX\ 简历模板}}{2015 年5月 -- 至今}
+% \role{\LaTeX, Python}{个人项目}
+% \begin{onehalfspacing}
+% 优雅的 \LaTeX\ 简历模板, https://github.com/billryan/resume
+% \begin{itemize}
+%   \item 容易定制和扩展
+%   \item 完善的 Unicode 字体支持，使用 \XeLaTeX\ 编译
+%   \item 支持 FontAwesome 4.5.0
+% \end{itemize}
+% \end{onehalfspacing}
+
+% Reference Test
+%\datedsubsection{\textbf{Paper Title\cite{zaharia2012resilient}}}{May. 2015}
+%An xxx optimized for xxx\cite{verma2015large}
+%\begin{itemize}
+%  \item main contribution
+%\end{itemize}
+
+\section{\faCogs\ IT 技能}
+% increase linespacing [parsep=0.5ex]
+\begin{itemize}[parsep=0.5ex]
+  \item \textbf{编程语言}: C > rust = c++ > python = bash
+  \item \textbf{平台}: Linux
+  \item \textbf{开发工具与流程}:
+    \begin{itemize}
+      \item \textbf{版本控制:} Git, Gerrit (熟悉代码审查流程)
+      \item \textbf{构建系统:} Makefile, CMake, Cargo
+      \item \textbf{开发环境:} VS Code, Vim/Neovim, WSL
+      \item \textbf{调试分析:} GDB, , Wireshark
+    \end{itemize}
+  \item \textbf{网络知识:} 熟悉 TCP/IP 协议栈，了解 DHCP, Samba 等应用层协议
+\end{itemize}
+
+\section{\faTrophy\ 获奖情况}
+\datedline{\textit{三等奖}, ACM 校赛}{2020 年10 月}
+% \datedline{其他奖项}{2015}
+
+\section{\faInfo\ 其他}
+% increase linespacing [parsep=0.5ex]
+\begin{itemize}[parsep=0.5ex]
+  %\item 技术博客: http://blog.yours.me
+  \item 语言: 英语 - 工作水平(CET-6)
+  \item 语言: 法语 - 入门
+  \item 业余爱好：业余长跑爱好者，曾完成半程马拉松
+\end{itemize}
+
+%% Reference
+%\newpage
+%\bibliographystyle{IEEETran}
+%\bibliography{mycite}
+\end{document}
