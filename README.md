@@ -28,24 +28,7 @@ Hit branch [master](https://github.com/billryan/resume/tree/master) if you wanna
 - 完美的简体中文支持，默认使用 adobefonts 的四套简体中文字型，其他字型可自行添加。
 - 支持图标字体 FontAwesome 4.6.3
 
-### 样例输出
-
-![English](https://user-images.githubusercontent.com/1292567/62409353-3fecfc00-b608-11e9-8e83-84962912c956.png)
-![English with photo](https://user-images.githubusercontent.com/1292567/62409351-3f546580-b608-11e9-9f6d-d232a68c5451.png)
-![简体中文](https://user-images.githubusercontent.com/1292567/62409352-3fecfc00-b608-11e9-8d9e-76243ca3052a.png)
-
-- [英文 PDF](https://github.com/billryan/resume/files/3463503/resume.pdf)
-- [加入照片的英文 PDF](https://github.com/billryan/resume/files/3463501/resume_photo.pdf)
-- [简体中文 PDF](https://github.com/billryan/resume/files/3463502/resume-zh_CN.pdf)
-
 ## 使用方法
-
-### Overleaf 在线编译
-
-感谢万能的『云计算』，`\LaTeX` 编译也可以放到云端了！使用这种方法无需在本机安装诸如 `CTeX/TeXlive/MacTeX` 等发行版，网站上还能有历史版本记录，十分方便！最简单的方法，浏览器中打开 [模板链接](https://www.overleaf.com/latex/templates/bill-ryans-elegant-latex-resume/xcqmhktmzmsw), 按需更改自己的名字和联系方式等。
-在线预览时需要注意 Overleaf 自带的 PDF 阅读器对中文支持不太好(可能会显示乱码)，这时在编辑界面的左侧菜单选择使用 native 阅读器即可。
-
-中文模板的文件为 `resume-zh_CN.tex`, 英文模板的文件为 `resume.tex`, 带照片的模板文件为 `resume_photo.tex`.
 
 ### latexonline.cc
 
@@ -61,22 +44,7 @@ xelatex resume_photo.tex % 编译带照片的简历
 xelatex resume-zh_CN.tex % 编译中文简历
 ```
 
-### 中英文双语支持
-
-\LaTeX 的中文支持一直是不少 TeX 新手心中的梦魇，该简历模板最大的特色就是『无痛』支持中英文双语，『无痛』的含义是指开箱即用——在线或者克隆到本地后只需要更改自己的信息即可，不需要自己设置中文字体支持等操作。
-
-对 git 不了解或使用不方便的朋友可单独下载压缩包，解压即用。下载地址见 [GitHub 官网](https://github.com/billryan/resume/archive/zh_CN.zip), [大陆镜像加速](https://gods.coding.net/p/resume/git)
-
-对 git 比较了解的朋友可选择克隆后切换到`zh_CN`分支，`zh_CN` 是`master`分支的超集，即`zh_CN`包含`master`分支所有的文件。
-需要注意的是`zh_CN`分支包含 Adobe 的宋楷黑仿四套中文字体，体积较大(40 MB+)，如果只需要英文简历的可单独克隆`master`分支。
-
-中文使用UTF-8编码，对于大多数 Windows 用户来说，只要使用的不是太老的 CTeX 发行版，WinEdt 的中文支持也是毫无压力的。
-编译时务必使用 \XeLaTeX，其他编译方式会报错，因为依赖了 \XeTeX 的一些东西。
-
 ### 中英文切换
-
-英文模板范例见 <https://github.com/billryan/resume/blob/zh_CN/resume.tex> 
-中文模板范例见 <https://github.com/billryan/resume/blob/zh_CN/resume-zh_CN.tex>
 
 中文模板与英文模板的区别仅有两行——使用中文时仅需反注释以下两行，模板中已默认启用，第一次编译时耗时相对较长(引入了外部中文字型)，耐心等待下。
 
@@ -92,7 +60,7 @@ xelatex resume-zh_CN.tex % 编译中文简历
 
 参考文献的引用采用 bib + bst 的方式管理，bib 中存放 BibTeX 格式的引用文本，bst 用于控制 bib 文件的展示形式，默认为 IEEEtran. 编译方式可选如下：
 
-1. OSX/Linux 用户 `latexmk -pdf -pvc -silent myresume-zh_CN.tex` latexmkrc 配置文件可参考我的 [dotfiles/latexmkrc](https://github.com/billryan/dotfiles/blob/master/latex/latexmkrc)
+1. OSX/Linux 用户 `latexmk -pdf -pvc -silent myresume-zh_CN.tex` latexmkrc 配置文件可参考 [dotfiles/latexmkrc](https://github.com/billryan/dotfiles/blob/master/latex/latexmkrc)
 2. Windows 用户可使用 WinEdt 中的 TeXify 选项编译(未测试)
 
 除了以上两种编译方式，你还可以使用传统的编译方式：
